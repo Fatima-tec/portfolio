@@ -7,4 +7,4 @@ function render(category){cards.replaceChildren();
 document.body.classList.toggle('dark',localStorage.getItem('theme')==='dark');
 document.querySelector('#theme').onclick=()=>{document.body.classList.toggle('dark');
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 localStorage.setItem('theme',document.body.classList.contains('dark')?'dark':'light')};
-document.querySelector('#greeting').textContent=new Date().getHours()<12?'Good morning!':'Welcome to Fatim's portfolio!';
+document.querySelector('#greeting').textContent=new Date().getHours()<12?'Good morning!':"Let's explore my projects";
